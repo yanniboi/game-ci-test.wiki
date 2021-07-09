@@ -1,3 +1,5 @@
+![Workflow demo](https://user-images.githubusercontent.com/1744957/125079869-022e6300-e0bc-11eb-85f0-291a08a65507.png)
+
 ## Links
 
  - [Game.ci - Getting started](https://game.ci/docs/gitlab/getting-started)
